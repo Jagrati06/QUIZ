@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Start Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <div id="quiz-box">
+      <div id="progress-bar"></div>
+      <h2 id="question">Loading...</h2>
+      <div id="options"></div>
+      <button id="nextBtn">Next</button>
+    </div>
+    <div id="result-box" class="hidden">
+      <h2>Quiz Completed!</h2>
+      <p id="score-text"></p>
+      <p id="feedback"></p>
+      <a href="index.html" class="home-btn">Back to Home</a>
+    </div>
+  </div>
+  <script src="question.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

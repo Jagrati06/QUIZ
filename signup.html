@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - Quiz App</title>
+  <link rel="stylesheet" href="form.css"/>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create a Quiz App Account</h2>
+    <div class="form-group">
+      <label for="signup-email">Email Address</label>
+      <input type="email" id="signup-email" placeholder="Enter your email" required />
+    </div>
+    <div class="form-group">
+      <label for="signup-password">Password</label>
+      <input type="password" id="signup-password" placeholder="Create a password" required />
+    </div>
+    <button class="form-button" onclick="signupUser()">Sign Up</button>
+    <p class="form-text">
+      Already have an account? <a href="login.html">Login</a>
+    </p>
+  </div>
+  <script src="form.js"></script>
+</body>
+</html>
